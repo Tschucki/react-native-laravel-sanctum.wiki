@@ -1,6 +1,6 @@
 # API Reference
 
-In this section, you'll find details about the available methods and hooks provided by `[Your Project Name]` for integrating Laravel Sanctum authentication into your React Native app.
+In this section, you'll find details about the available methods and hooks provided by `React Native Laravel Sanctum` for integrating Laravel Sanctum authentication into your React Native app.
 
 ## `useAuth`
 
