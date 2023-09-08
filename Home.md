@@ -6,28 +6,13 @@ Welcome to the official documentation for React Native Laravel Sanctum! This Wik
 
 ## Table of Contents
 
-- [Installation](#installation)
-- [Usage](#usage)
 - [API Reference](#api-reference)
 - [Contributing](#contributing)
-- [License](#license)
-
-## Installation
-
-Learn how to install and set up React Native Laravel Sanctum in your React Native app.
-
-## Usage
-
-Discover how to use React Native Laravel Sanctum for user authentication, token management, and more.
 
 ## API Reference
 
-Explore the hooks, functions, and methods available in React Native Laravel Sanctum for advanced usage and customization.
+Explore the hooks, functions, and methods available in React Native Laravel Sanctum for advanced usage and customization. [Read more...](https://github.com/Tschucki/react-native-laravel-sanctum/wiki/API-Reference)
 
 ## Contributing
 
-Interested in contributing to React Native Laravel Sanctum? Read our guidelines and join the community effort!
-
-## License
-
-Check out the licensing details for React Native Laravel Sanctum.
+Interested in contributing to React Native Laravel Sanctum? Read [our guidlines](https://github.com/Tschucki/react-native-laravel-sanctum/blob/main/CONTRIBUTING.md) and join the community effort!
